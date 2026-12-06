@@ -1,0 +1,11 @@
+{
+  "/icon.png/route": "app/icon.png/route.js",
+  "/page": "app/page.js",
+  "/(app)/apps/page": "app/(app)/apps/page.js",
+  "/(app)/leaves/page": "app/(app)/leaves/page.js",
+  "/(app)/timesheets/page": "app/(app)/timesheets/page.js",
+  "/(app)/beat-plans/page": "app/(app)/beat-plans/page.js",
+  "/(app)/opportunities/page": "app/(app)/opportunities/page.js",
+  "/(app)/claims/page": "app/(app)/claims/page.js",
+  "/(app)/rates/page": "app/(app)/rates/page.js"
+}

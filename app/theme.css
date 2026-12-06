@@ -1,0 +1,86 @@
+/* ── Dark theme ─────────────────────────────────────────────────────────
+   Activated by ThemeToggle via <html data-theme="dark">. Token overrides
+   mirror saas.css (which loads earlier and wins on equal specificity;
+   html[data-theme] outranks :root), plus fixes for hardcoded light
+   surfaces in globals.css / grid.css / approval-center.css. */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* SaaS design tokens (oklch, same ramps as saas.css inverted) */
+  --neutral-0: oklch(19% 0.014 285);
+  --neutral-50: oklch(15.5% 0.012 285);
+  --neutral-100: oklch(24% 0.017 285);
+  --neutral-200: oklch(30% 0.019 285);
+  --neutral-500: oklch(64% 0.02 280);
+  --neutral-700: oklch(81% 0.015 280);
+  --neutral-900: oklch(93% 0.008 280);
+  --bg: var(--neutral-50);
+  --surface: var(--neutral-0);
+  --ink: var(--neutral-900);
+  --ink-2: var(--neutral-700);
+  --muted: var(--neutral-500);
+  --border: var(--neutral-200);
+  --border-strong: oklch(37% 0.02 285);
+  --brand-soft: color-mix(in oklch, var(--brand) 16%, var(--surface));
+  --side-bg: var(--surface);
+  --side-bg-2: var(--surface);
+  --side-ink: var(--ink-2);
+  --side-ink-strong: var(--ink);
+  --side-active: var(--brand);
+  --shadow-sm: 0 1px 2px oklch(10% 0.01 280 / 0.4);
+  --shadow-md: 0 12px 32px oklch(10% 0.01 280 / 0.5);
+
+  /* Status badge tokens from globals.css */
+  --green-bg: oklch(30% 0.05 155);  --green-ink: oklch(85% 0.14 155);
+  --amber-bg: oklch(31% 0.05 85);   --amber-ink: oklch(85% 0.13 85);
+  --red-bg: oklch(30% 0.06 25);     --red-ink: oklch(82% 0.13 25);
+  --blue-bg: oklch(30% 0.06 260);   --blue-ink: oklch(83% 0.11 260);
+  --gray-bg: oklch(28% 0.015 285);  --gray-ink: oklch(78% 0.015 285);
+}
+
+/* Hardcoded light surfaces → dark equivalents */
+html[data-theme="dark"] th { background: oklch(23% 0.016 285); }
+html[data-theme="dark"] tbody tr:hover { background: oklch(24% 0.017 285); }
+html[data-theme="dark"] button.ghost:hover { background: var(--neutral-100); }
+html[data-theme="dark"] button:disabled { background: oklch(35% 0.02 285); }
+html[data-theme="dark"] .drawer .drawer-close:hover { background: var(--neutral-100); }
+html[data-theme="dark"] .modal-card { background: var(--surface); color: var(--ink); }
+html[data-theme="dark"] .login-main { background: var(--bg); }
+html[data-theme="dark"] .login-card { background: var(--surface); border-color: var(--border); }
+html[data-theme="dark"] .toast-success { background: oklch(26% 0.05 155); border-color: oklch(38% 0.07 155); color: oklch(85% 0.14 155); }
+html[data-theme="dark"] .toast-error { background: oklch(27% 0.06 25); border-color: oklch(40% 0.09 25); color: oklch(84% 0.13 25); }
+html[data-theme="dark"] .error-banner { background: oklch(27% 0.06 25); color: oklch(84% 0.13 25); border-color: oklch(40% 0.09 25); }
+html[data-theme="dark"] .warning-banner { background: oklch(28% 0.05 85); color: oklch(85% 0.12 85); border-color: oklch(40% 0.07 85); }
+html[data-theme="dark"] .chat-row.ai .chat-bubble { background: var(--neutral-100); color: var(--ink); }
+html[data-theme="dark"] .field-builder, html[data-theme="dark"] .order-item { background: var(--neutral-100); }
+html[data-theme="dark"] .detail-summary > div { background: var(--neutral-100); }
+html[data-theme="dark"] .balance-callout { background: var(--neutral-100); }
+html[data-theme="dark"] .ai-grade.Hot { background: oklch(30% 0.08 25); color: oklch(80% 0.15 25); }
+html[data-theme="dark"] .ai-grade.Warm { background: oklch(30% 0.07 65); color: oklch(83% 0.13 65); }
+html[data-theme="dark"] .ai-grade.Watch { background: oklch(29% 0.06 95); color: oklch(83% 0.12 95); }
+html[data-theme="dark"] .bulk-import-dropzone { background: var(--neutral-100); border-color: var(--border-strong); color: var(--muted); }
+html[data-theme="dark"] .bulk-import-ai-option { background: oklch(28% 0.06 300); color: oklch(83% 0.11 300); }
+html[data-theme="dark"] .bulk-import-mapping { background: var(--neutral-100); }
+html[data-theme="dark"] .bulk-import-summary > span { background: var(--neutral-100); color: var(--muted); }
+html[data-theme="dark"] .bulk-import-summary .invalid,
+html[data-theme="dark"] .bulk-status.invalid, html[data-theme="dark"] .bulk-status.failed { background: oklch(27% 0.06 25); color: oklch(84% 0.13 25); }
+html[data-theme="dark"] .bulk-import-preview { background: var(--surface); }
+html[data-theme="dark"] .bulk-import-preview th { background: var(--neutral-100); color: var(--ink-2); }
+html[data-theme="dark"] .bulk-import-preview tr.has-error td { background: oklch(27% 0.06 25); }
+html[data-theme="dark"] .bulk-import-preview tr.is-imported td { background: oklch(26% 0.05 155); }
+html[data-theme="dark"] .technician-card.eligible { background: oklch(26% 0.05 155); border-color: oklch(45% 0.09 155); }
+
+/* AG Grid shell hardcodes (grid.css) */
+html[data-theme="dark"] .app-grid-shell { color: var(--ink); }
+html[data-theme="dark"] .app-grid-search { background: var(--surface); border-color: var(--border-strong); color: var(--muted); }
+html[data-theme="dark"] .app-grid-row-unread { background: color-mix(in srgb, var(--brand) 9%, var(--surface)); }
+html[data-theme="dark"] .user-analytics-kpis > div { background: var(--surface); border-color: var(--border); }
+html[data-theme="dark"] .user-analytics-icon { background: color-mix(in srgb, var(--brand) 14%, var(--surface)); }
+
+/* Sidebar hovers reference neutral-50 which the token flip handles; keep
+   active item readable on dark. */
+html[data-theme="dark"] .sidebar a.active { background: var(--brand-soft); }
+
+/* Subtle scrollbars for dark surfaces */
+html[data-theme="dark"] * { scrollbar-color: var(--border-strong) transparent; }
