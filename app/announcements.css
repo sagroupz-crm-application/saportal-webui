@@ -1,0 +1,32 @@
+/* Announcements page — celebration strip, feed cards and settings. */
+
+.anniv-strip {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
+}
+.anniv-chip {
+  display: flex; align-items: center; gap: 10px; padding: 10px 14px;
+  border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+}
+.anniv-chip.today {
+  border-color: color-mix(in oklch, var(--brand) 45%, var(--border));
+  background: color-mix(in oklch, var(--brand) 6%, var(--surface));
+  box-shadow: 0 4px 14px color-mix(in oklch, var(--brand) 12%, transparent);
+}
+.anniv-chip .anniv-emoji { font-size: 22px; line-height: 1; }
+.anniv-chip b { display: block; font-size: 13px; }
+.anniv-chip small { color: var(--muted); font-size: 11px; }
+
+.anniv-feed {
+  display: flex; flex-direction: column; gap: 12px; max-width: 860px;
+}
+.anniv-card {
+  display: flex; gap: 14px; padding: 16px 18px;
+  border: 1px solid var(--border); border-radius: 14px; background: var(--surface);
+}
+.anniv-card-emoji { font-size: 26px; line-height: 1.2; }
+.anniv-card-body { flex: 1; min-width: 0; }
+.anniv-card-body h3 { margin: 6px 0 4px; font-size: 15px; }
+.anniv-card-body p { margin: 0 0 6px; font-size: 13px; color: var(--ink-2); line-height: 1.55; white-space: pre-wrap; }
+.anniv-card-meta { display: flex; align-items: center; gap: 10px; }
+
+.anniv-toggle { display: flex; align-items: center; gap: 8px; font-size: 13px; }

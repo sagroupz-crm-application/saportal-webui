@@ -19,6 +19,9 @@ import ThemeToggle from "@/components/ThemeToggle";
 import { ConfirmHost } from "@/components/Confirm";
 import { useLabels, type LabelMap } from "@/lib/labels";
 import "../approval-center.css";
+import "../announcements.css";
+import "../requests.css";
+import "../onboarding.css";
 
 const MENU_LABEL_KEYS: Record<string, keyof LabelMap> = {
   opportunities: "opportunity", stages: "opportunity", organizations: "customer",

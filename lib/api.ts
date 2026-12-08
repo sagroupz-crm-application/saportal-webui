@@ -253,6 +253,22 @@ export async function login(email: string, password: string, workspace = ""): Pr
   return data;
 }
 
+// Request a password-reset OTP (delivered by email and WhatsApp/SMS).
+export async function forgotPassword(email: string): Promise<{ message: string }> {
+  return api<{ message: string }>("/api/v1/auth/forgot-password", {
+    method: "POST",
+    body: JSON.stringify({ email }),
+  });
+}
+
+// Reset the password with the OTP received over email / WhatsApp / SMS.
+export async function resetPassword(email: string, otp: string, newPassword: string): Promise<{ reset: boolean }> {
+  return api<{ reset: boolean }>("/api/v1/auth/reset-password", {
+    method: "POST",
+    body: JSON.stringify({ email, otp, new_password: newPassword }),
+  });
+}
+
 export async function changePassword(currentPassword: string, newPassword: string) {
   return api<{ must_change_password: boolean }>("/api/v1/auth/change-password", {
     method: "POST",

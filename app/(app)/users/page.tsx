@@ -27,6 +27,7 @@ type User = {
   id: string; name: string; first_name?: string; last_name?: string; username?: string; email: string;
   phone?: string; mobile?: string; role: string; role_id?: string; role_name?: string; manager_id?: string;
   org_id: string; org_name: string; vehicle_type?: string; employee_code?: string; shift_key?: string;
+  date_of_birth?: string; date_of_joining?: string;
   product_mappings?: { node_id: string; name: string; level: number }[]; custom_fields?: CustomFieldValues;
   is_active: boolean; last_login_at?: string; locked_until?: string; must_change_password?: boolean;
 };
@@ -37,12 +38,14 @@ type MappingForm = { segment_id: string; vertical_ids: string[]; segment_ids: st
 type FormState = MappingForm & {
   first_name: string; last_name: string; email: string; username: string; password: string;
   mobile: string; employee_code: string; role_id: string; org_id: string; vehicle_type: string;
-  manager_id: string; shift_key: string; must_change_password: boolean;
+  manager_id: string; shift_key: string; must_change_password: boolean; onboarding: boolean;
+  date_of_birth: string; date_of_joining: string;
   custom_fields: CustomFieldValues;
 };
 const EMPTY_CREATE: FormState = {
   first_name: "", last_name: "", email: "", username: "", password: "", mobile: "", employee_code: "",
-  role_id: "", org_id: "", vehicle_type: "two_wheeler", manager_id: "", shift_key: "", must_change_password: true,
+  role_id: "", org_id: "", vehicle_type: "two_wheeler", manager_id: "", shift_key: "", must_change_password: true, onboarding: false,
+  date_of_birth: "", date_of_joining: "",
   segment_id: "", vertical_ids: [], segment_ids: [], custom_fields: {},
 };
 
@@ -169,6 +172,7 @@ export default function UsersPage() {
     const next: FormState = { ...EMPTY_CREATE, first_name: u.first_name ?? u.name, last_name: u.last_name ?? "", email: u.email,
       username: u.username ?? "", mobile: u.mobile ?? u.phone ?? "", employee_code: u.employee_code ?? "", role_id: u.role_id ?? "",
       org_id: u.org_id, vehicle_type: u.vehicle_type ?? "two_wheeler", manager_id: u.manager_id ?? "", shift_key: u.shift_key ?? "",
+      date_of_birth: u.date_of_birth ?? "", date_of_joining: u.date_of_joining ?? "",
       segment_id: u.role === "employee" ? segs[0]?.node_id ?? "" : "", vertical_ids: u.role === "employee" ? (verts[0] ? [verts[0].node_id] : []) : verts.map((v) => v.node_id),
       segment_ids: segs.map((s) => s.node_id), custom_fields: u.custom_fields ?? {}, must_change_password: u.must_change_password ?? false };
     setEditing(u); setEditForm(next); setEditInitial(next); setTouched({}); setShowPassword(false);
@@ -201,8 +205,10 @@ export default function UsersPage() {
         password: form.password || undefined, must_change_password: form.must_change_password,
         mobile: form.mobile || undefined, employee_code: form.employee_code || undefined, role_id: form.role_id, org_id: form.org_id,
         manager_id: form.manager_id || undefined, shift_key: form.shift_key || undefined, product_nodes: mappingPayload(selectedBaseRole, form),
+        date_of_birth: form.date_of_birth || undefined, date_of_joining: form.date_of_joining || undefined,
         vehicle_type: ["marketing_user", "employee"].includes(selectedBaseRole ?? "") ? form.vehicle_type : undefined,
         custom_fields: Object.keys(form.custom_fields).length ? form.custom_fields : undefined,
+        onboarding: form.onboarding || undefined,
       }) });
       setNotice(res.temporary_password ? `User created. One-time temporary password: ${res.temporary_password}` : "User created.");
       setShowForm(false);
@@ -222,6 +228,7 @@ export default function UsersPage() {
         role_id: editing.role === "super_admin" ? undefined : editForm.role_id || undefined, org_id: editForm.org_id,
         vehicle_type: ["marketing_user", "employee"].includes(editBaseRole ?? "") ? editForm.vehicle_type : undefined,
         manager_id: editForm.manager_id || undefined, shift_key: editForm.shift_key, product_nodes: mappingPayload(editBaseRole, editForm),
+        date_of_birth: editForm.date_of_birth, date_of_joining: editForm.date_of_joining,
         custom_fields: Object.keys(editForm.custom_fields).length ? editForm.custom_fields : undefined,
       }) });
       setEditing(null); setNotice("User and division assignment updated.");
@@ -261,7 +268,8 @@ export default function UsersPage() {
       <div className="field"><label>Mobile number</label><input type="tel" value={f.mobile} onChange={(e) => set({ ...f, mobile: e.target.value })} /></div></div>
       <div className="field"><label>Employee code</label><input {...inputProps("employee_code")} value={f.employee_code} onChange={(e) => set({ ...f, employee_code: e.target.value })} /><FieldHelp id={`${create ? "create" : "edit"}-employee_code-help`} error={err("employee_code")}>{create ? "Leave blank to use the configured employee-code series, or enter a unique HR code." : "Unique HR code used in reports and document numbering."}</FieldHelp></div>
       {create && <div className="field"><label>Password</label><div className="password-control"><input {...inputProps("password")} type={showPassword ? "text" : "password"} autoComplete="new-password" placeholder="Leave blank to auto-generate" value={f.password} onChange={(e) => set({ ...f, password: e.target.value })} /><button type="button" className="ghost" onClick={() => setShowPassword((v) => !v)}>{showPassword ? "Hide" : "Show"}</button><button type="button" className="ghost" onClick={() => set({ ...f, password: generateSecurePassword(), must_change_password: true })}>Generate</button></div><div className="password-strength" aria-hidden="true"><span style={{ width: `${strength.score * 25}%` }} /></div><FieldHelp id="create-password-help" error={err("password")}>{strength.label} · {strength.hint}</FieldHelp></div>}
-      {create && <label className="dynamic-check"><input type="checkbox" checked={f.must_change_password} onChange={(e) => set({ ...f, must_change_password: e.target.checked })} />Require password change at first login</label>}</div>
+      {create && <label className="dynamic-check"><input type="checkbox" checked={f.must_change_password} onChange={(e) => set({ ...f, must_change_password: e.target.checked })} />Require password change at first login</label>}
+      {create && <label className="dynamic-check"><input type="checkbox" checked={f.onboarding} onChange={(e) => set({ ...f, onboarding: e.target.checked })} />Provisional onboarding hire — joins as employee, real role activates after HR validates the onboarding form</label>}</div>
 
       <div className="drawer-section"><h3>Access & assignment</h3><div className="field"><label>Internal division<span className="required-mark">*</span></label><select {...inputProps("org_id")} disabled={!isSuper} value={f.org_id} onChange={(e) => set({ ...f, org_id: e.target.value })}><option value="">Select internal division…</option>{orgOptions.map((org) => <option key={org.id} value={org.id}>{org.label}</option>)}</select><FieldHelp id={`${create ? "create" : "edit"}-org_id-help`} error={err("org_id")}>Customer companies are intentionally excluded.</FieldHelp></div>
       <div className="field-row"><div className="field"><label>Role<span className="required-mark">*</span></label><select {...inputProps("role_id")} disabled={!create && editing?.role === "super_admin"} value={f.role_id} onChange={(e) => set({ ...f, role_id: e.target.value })}><option value="">{!create && editing?.role === "super_admin" ? "Super Admin (protected)" : "Select role…"}</option>{assignableRoles.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}</select><FieldHelp id={`${create ? "create" : "edit"}-role_id-help`} error={err("role_id")}>Menu and action permissions come from the selected role.</FieldHelp></div>
@@ -269,6 +277,12 @@ export default function UsersPage() {
       <MappingPickers baseRole={baseRole} value={f} onChange={(v) => set({ ...f, ...v })} segments={segments} verticals={verticals} />
       <div className="field"><label>Reports to</label><select value={f.manager_id} onChange={(e) => set({ ...f, manager_id: e.target.value })}><option value="">No manager</option>{managerOptions.map((u) => <option key={u.id} value={u.id}>{u.name} — {(u.role_name ?? u.role).replaceAll("_", " ")}</option>)}</select><FieldHelp>Used for reporting-manager approvals and team visibility.</FieldHelp></div>
       <div className="field"><label>Attendance shift</label><select value={f.shift_key} onChange={(e) => set({ ...f, shift_key: e.target.value })}><option value="">Client default shift</option>{settings.shifts.map((shift) => <option key={shift.key} value={shift.key}>{shift.label} · {shift.start}–{shift.end}</option>)}</select><FieldHelp>Future check-ins use this shift; existing attendance keeps its original snapshot.</FieldHelp></div></div>
+
+      <div className="drawer-section"><h3>Celebrations</h3>
+        <div className="field-row"><div className="field"><label>Date of birth</label><input type="date" value={f.date_of_birth} onChange={(e) => set({ ...f, date_of_birth: e.target.value })} /><FieldHelp>Shown on the Announcements page on the day.</FieldHelp></div>
+        </div>
+        <div className="field"><label>Date of joining</label><input type="date" value={f.date_of_joining} onChange={(e) => set({ ...f, date_of_joining: e.target.value })} /><FieldHelp>Work-anniversary reminders count years from this date.</FieldHelp></div>
+      </div>
       <CustomFieldsInput entity="user" value={f.custom_fields} onChange={(v) => set({ ...f, custom_fields: v })} />
     </>;
   }

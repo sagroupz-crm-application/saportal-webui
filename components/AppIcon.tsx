@@ -1,8 +1,8 @@
 import {
   BarChart3, Bell, Blocks, BriefcaseBusiness, Bug, Building2, CalendarDays,
   Clock3, Flag, Gauge, Grid3X3, History, Layers3, LayoutDashboard,
-  ListPlus, Map, MapPin, Network, Plane, ReceiptText, Route, Settings2,
-  ShieldCheck, Sparkles, Sun, Tags, Users, UsersRound, Workflow,
+  ListPlus, Map, MapPin, Megaphone, Network, Plane, ReceiptText, Route, Settings2,
+  ShieldCheck, Sparkles, Sun, Tags, Ticket, UserCheck, Users, UsersRound, Workflow,
 } from "lucide-react";
 
 const ICONS = {
@@ -12,8 +12,9 @@ const ICONS = {
   briefcase: BriefcaseBusiness, plane: Plane, gauge: Gauge,
   users: Users, collaboration: UsersRound, shield: ShieldCheck, flag: Flag, history: History,
   gear: Settings2, network: Network, fields: ListPlus,
-  workflow: Workflow, blocks: Blocks, chart: BarChart3, bug: Bug,
-  sparkles: Sparkles, bell: Bell,
+  workflow: Workflow, blocks: Blocks, chart: BarChart3, bug: Bug, ticket: Ticket,
+  usercheck: UserCheck,
+  sparkles: Sparkles, bell: Bell, megaphone: Megaphone,
 };
 
 export default function AppIcon({ name, size = 18 }: { name: string; size?: number }) {

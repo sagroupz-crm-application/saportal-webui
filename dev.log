@@ -1,0 +1,674 @@
+
+> saportal-webui@0.1.0 dev
+> node scripts/dev.mjs --port 7100
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:7100
+   - Network:      http://10.247.154.212:7100
+   - Experiments (use with caution):
+     · optimizePackageImports
+
+ ✓ Starting...
+ ✓ Ready in 1647ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6.9s (681 modules)
+ GET / 200 in 9095ms
+ ○ Compiling /api/health ...
+ ✓ Compiled /api/health in 1312ms (701 modules)
+ GET /api/health 200 in 1717ms
+ ✓ Compiled in 992ms (253 modules)
+ ✓ Compiled in 17.1s (267 modules)
+ ○ Compiling /announcements ...
+ ✓ Compiled /announcements in 2.7s (855 modules)
+ GET /announcements 200 in 4222ms
+ GET /announcements 200 in 91ms
+ ✓ Compiled / in 208ms (515 modules)
+ GET / 200 in 293ms
+ GET / 200 in 36ms
+ ○ Compiling /apps ...
+ ✓ Compiled /apps in 837ms (853 modules)
+ GET /apps 200 in 948ms
+ GET /announcements 200 in 283ms
+ GET /apps 200 in 63ms
+ ○ Compiling /orders ...
+ ✓ Compiled /orders in 6.7s (872 modules)
+ GET /orders 200 in 6792ms
+ ○ Compiling /service-orders ...
+ ✓ Compiled /service-orders in 1760ms (879 modules)
+ GET /service-orders 200 in 1876ms
+ ✓ Compiled in 807ms (879 modules)
+ ○ Compiling /icon.png ...
+ ✓ Compiled /icon.png in 569ms (553 modules)
+ GET /icon.png?5003b7f56f4f67e7 200 in 876ms
+ GET /announcements 200 in 98ms
+ ○ Compiling /users ...
+ ✓ Compiled /users in 4.2s (1621 modules)
+ GET /users 200 in 5004ms
+ GET /announcements 200 in 85ms
+ ✓ Compiled /icon.png in 436ms (553 modules)
+ GET /icon.png?5003b7f56f4f67e7 200 in 804ms
+ ✓ Compiled in 1003ms (901 modules)
+ ✓ Compiled in 1241ms (903 modules)
+ ✓ Compiled in 422ms (903 modules)
+ ✓ Compiled in 1588ms (920 modules)
+ GET /announcements 200 in 614ms
+ GET /announcements 200 in 621ms
+ ✓ Compiled in 1094ms (906 modules)
+ GET /announcements 200 in 132ms
+ GET /announcements 200 in 133ms
+ ○ Compiling /requests ...
+ ✓ Compiled /requests in 1410ms (917 modules)
+ GET /requests 200 in 2676ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 580ms (918 modules)
+ GET /login 404 in 777ms
+ GET /requests 200 in 70ms
+ ○ Compiling /bugs ...
+ ✓ Compiled /bugs in 1177ms (925 modules)
+ GET /bugs 200 in 1447ms
+ ○ Compiling /icon.png ...
+ ✓ Compiled /icon.png in 628ms (555 modules)
+ GET /icon.png?5003b7f56f4f67e7 200 in 815ms
+ ✓ Compiled in 1388ms (910 modules)
+ ✓ Compiled in 1200ms (912 modules)
+ ✓ Compiled in 1519ms (929 modules)
+ GET /announcements 200 in 564ms
+ GET /announcements 200 in 558ms
+ ✓ Compiled in 1094ms (915 modules)
+ GET /announcements 200 in 77ms
+ GET /announcements 200 in 77ms
+ ○ Compiling /onboarding ...
+ ✓ Compiled /onboarding in 1563ms (926 modules)
+ GET /onboarding 200 in 2688ms
+ ✓ Compiled in 1030ms (377 modules)
+ ✓ Compiled in 215ms (377 modules)
+ ✓ Compiled in 169ms (377 modules)
+ ○ Compiling /users ...
+ ✓ Compiled /users in 2.2s (1260 modules)
+ GET /users 200 in 2804ms
+ ✓ Compiled /onboarding in 405ms (1265 modules)
+ GET /onboarding 200 in 641ms
+ ✓ Compiled /requests in 442ms (1270 modules)
+ GET /requests 200 in 699ms
+ ✓ Compiled in 1223ms (917 modules)
+ ✓ Compiled in 394ms (917 modules)
+ GET /announcements 200 in 537ms
+ GET /announcements 200 in 539ms
+ ✓ Compiled in 983ms (917 modules)
+ GET /announcements 200 in 87ms
+ GET /announcements 200 in 89ms
+ ○ Compiling /referrals ...
+ ✓ Compiled /referrals in 783ms (928 modules)
+ GET /referrals 200 in 2164ms
+ ✓ Compiled in 909ms (919 modules)
+ ✓ Compiled in 236ms (379 modules)
+ ✓ Compiled in 164ms (379 modules)
+ ✓ Compiled in 203ms (379 modules)
+ ✓ Compiled in 171ms (379 modules)
+ ✓ Compiled in 176ms (379 modules)
+ ✓ Compiled /referrals in 389ms (549 modules)
+ GET /referrals 200 in 1354ms
+ ✓ Compiled in 800ms (919 modules)
+ ✓ Compiled in 198ms (379 modules)
+ ✓ Compiled /referrals in 424ms (549 modules)
+ GET /referrals 200 in 1313ms
+ GET /announcements 200 in 319ms
+ GET /announcements 200 in 286ms
+ ✓ Compiled in 787ms (919 modules)
+ GET /announcements 200 in 126ms
+ GET /announcements 200 in 45ms
+ ✓ Compiled in 203ms (379 modules)
+ ✓ Compiled in 181ms (379 modules)
+ ✓ Compiled in 208ms (379 modules)
+ ✓ Compiled in 226ms (379 modules)
+ ✓ Compiled in 249ms (379 modules)
+ ○ Compiling /register ...
+ ⨯ ./app/register/page.tsx
+Error:   [31mx[0m Expected '</', got '.'
+    ,-[[36;1;4mD:\sa\SA PORTAL\frontend-service\app\register\page.tsx[0m:87:1]
+ [2m84[0m |             <button onClick={() => router.push("/")}>Sign in now</button>
+ [2m85[0m |           </> : <>
+ [2m86[0m |             <h1>Create your account</h1>
+ [2m87[0m |             <div className="sub">{prefill ? <>Welcome, <b>{prefill.candidate_name}</b>. Set a password for <b>{prefill.candidate_email}</b>{prefill.job_title ? <> — offered position: <b>{prefill.job_title}</b>{prefill.joining_date ? <> (joining {prefill.joining_date})</> : null}</> : null>.</> : "Loading your invitation…"}</div>
+    : [35;1m                                                                                                                                                                                                                                                                                                  ^[0m
+ [2m88[0m |             <form onSubmit={onSubmit}>
+ [2m89[0m |               <div className="field"><label htmlFor="pw">Choose a password</label><input id="pw" type="password" placeholder="At least 12 characters, mixed case + number + symbol" value={password} required minLength={12} autoComplete="new-password" onChange={(e) => setPassword(e.target.value)} /></div>
+ [2m90[0m |               <div className="field"><label htmlFor="pw2">Confirm password</label><input id="pw2" type="password" placeholder="Repeat your password" value={confirm} required minLength={12} autoComplete="new-password" onChange={(e) => setConfirm(e.target.value)} /></div>
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/register/page.tsx
+ ⨯ ./app/register/page.tsx
+Error:   [31mx[0m Expected '</', got '.'
+    ,-[[36;1;4mD:\sa\SA PORTAL\frontend-service\app\register\page.tsx[0m:87:1]
+ [2m84[0m |             <button onClick={() => router.push("/")}>Sign in now</button>
+ [2m85[0m |           </> : <>
+ [2m86[0m |             <h1>Create your account</h1>
+ [2m87[0m |             <div className="sub">{prefill ? <>Welcome, <b>{prefill.candidate_name}</b>. Set a password for <b>{prefill.candidate_email}</b>{prefill.job_title ? <> — offered position: <b>{prefill.job_title}</b>{prefill.joining_date ? <> (joining {prefill.joining_date})</> : null}</> : null>.</> : "Loading your invitation…"}</div>
+    : [35;1m                                                                                                                                                                                                                                                                                                  ^[0m
+ [2m88[0m |             <form onSubmit={onSubmit}>
+ [2m89[0m |               <div className="field"><label htmlFor="pw">Choose a password</label><input id="pw" type="password" placeholder="At least 12 characters, mixed case + number + symbol" value={password} required minLength={12} autoComplete="new-password" onChange={(e) => setPassword(e.target.value)} /></div>
+ [2m90[0m |               <div className="field"><label htmlFor="pw2">Confirm password</label><input id="pw2" type="password" placeholder="Repeat your password" value={confirm} required minLength={12} autoComplete="new-password" onChange={(e) => setConfirm(e.target.value)} /></div>
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/register/page.tsx
+ ⨯ ./app/register/page.tsx
+Error:   [31mx[0m Expected '</', got '.'
+    ,-[[36;1;4mD:\sa\SA PORTAL\frontend-service\app\register\page.tsx[0m:87:1]
+ [2m84[0m |             <button onClick={() => router.push("/")}>Sign in now</button>
+ [2m85[0m |           </> : <>
+ [2m86[0m |             <h1>Create your account</h1>
+ [2m87[0m |             <div className="sub">{prefill ? <>Welcome, <b>{prefill.candidate_name}</b>. Set a password for <b>{prefill.candidate_email}</b>{prefill.job_title ? <> — offered position: <b>{prefill.job_title}</b>{prefill.joining_date ? <> (joining {prefill.joining_date})</> : null}</> : null>.</> : "Loading your invitation…"}</div>
+    : [35;1m                                                                                                                                                                                                                                                                                                  ^[0m
+ [2m88[0m |             <form onSubmit={onSubmit}>
+ [2m89[0m |               <div className="field"><label htmlFor="pw">Choose a password</label><input id="pw" type="password" placeholder="At least 12 characters, mixed case + number + symbol" value={password} required minLength={12} autoComplete="new-password" onChange={(e) => setPassword(e.target.value)} /></div>
+ [2m90[0m |               <div className="field"><label htmlFor="pw2">Confirm password</label><input id="pw2" type="password" placeholder="Repeat your password" value={confirm} required minLength={12} autoComplete="new-password" onChange={(e) => setConfirm(e.target.value)} /></div>
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/register/page.tsx
+ ⨯ ./app/register/page.tsx
+Error:   [31mx[0m Expected '</', got '.'
+    ,-[[36;1;4mD:\sa\SA PORTAL\frontend-service\app\register\page.tsx[0m:87:1]
+ [2m84[0m |             <button onClick={() => router.push("/")}>Sign in now</button>
+ [2m85[0m |           </> : <>
+ [2m86[0m |             <h1>Create your account</h1>
+ [2m87[0m |             <div className="sub">{prefill ? <>Welcome, <b>{prefill.candidate_name}</b>. Set a password for <b>{prefill.candidate_email}</b>{prefill.job_title ? <> — offered position: <b>{prefill.job_title}</b>{prefill.joining_date ? <> (joining {prefill.joining_date})</> : null}</> : null>.</> : "Loading your invitation…"}</div>
+    : [35;1m                                                                                                                                                                                                                                                                                                  ^[0m
+ [2m88[0m |             <form onSubmit={onSubmit}>
+ [2m89[0m |               <div className="field"><label htmlFor="pw">Choose a password</label><input id="pw" type="password" placeholder="At least 12 characters, mixed case + number + symbol" value={password} required minLength={12} autoComplete="new-password" onChange={(e) => setPassword(e.target.value)} /></div>
+ [2m90[0m |               <div className="field"><label htmlFor="pw2">Confirm password</label><input id="pw2" type="password" placeholder="Repeat your password" value={confirm} required minLength={12} autoComplete="new-password" onChange={(e) => setConfirm(e.target.value)} /></div>
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/register/page.tsx
+ GET /register?token=test 500 in 8983ms
+ GET /announcements 500 in 2071ms
+ GET /announcements 500 in 2071ms
+ ⨯ ./app/register/page.tsx
+Error:   [31mx[0m Expected '</', got '.'
+    ,-[[36;1;4mD:\sa\SA PORTAL\frontend-service\app\register\page.tsx[0m:87:1]
+ [2m84[0m |             <button onClick={() => router.push("/")}>Sign in now</button>
+ [2m85[0m |           </> : <>
+ [2m86[0m |             <h1>Create your account</h1>
+ [2m87[0m |             <div className="sub">{prefill ? <>Welcome, <b>{prefill.candidate_name}</b>. Set a password for <b>{prefill.candidate_email}</b>{prefill.job_title ? <> — offered position: <b>{prefill.job_title}</b>{prefill.joining_date ? <> (joining {prefill.joining_date})</> : null}</> : null>.</> : "Loading your invitation…"}</div>
+    : [35;1m                                                                                                                                                                                                                                                                                                  ^[0m
+ [2m88[0m |             <form onSubmit={onSubmit}>
+ [2m89[0m |               <div className="field"><label htmlFor="pw">Choose a password</label><input id="pw" type="password" placeholder="At least 12 characters, mixed case + number + symbol" value={password} required minLength={12} autoComplete="new-password" onChange={(e) => setPassword(e.target.value)} /></div>
+ [2m90[0m |               <div className="field"><label htmlFor="pw2">Confirm password</label><input id="pw2" type="password" placeholder="Repeat your password" value={confirm} required minLength={12} autoComplete="new-password" onChange={(e) => setConfirm(e.target.value)} /></div>
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/register/page.tsx
+ GET /announcements 500 in 1213ms
+ GET /announcements 500 in 1212ms
+ GET /referrals 500 in 1242ms
+ GET /announcements 500 in 35ms
+ GET /announcements 500 in 50ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled /referrals in 1335ms (1293 modules)
+ GET /announcements 200 in 3696ms
+ GET /announcements 200 in 2840ms
+ ○ Compiling /icon.png ...
+ ✓ Compiled /icon.png in 701ms (776 modules)
+ GET /icon.png?5003b7f56f4f67e7 200 in 923ms
+ GET /register?token=test 200 in 327ms
+ GET /referrals 200 in 97ms
+ ✓ Compiled in 1770ms (1177 modules)
+ ✓ Compiled in 234ms (533 modules)
+ ✓ Compiled in 227ms (533 modules)
+ ○ Compiling /referrals ...
+ ✓ Compiled /referrals in 915ms (653 modules)
+ GET /referrals 200 in 2185ms
+ ○ Compiling /accounts ...
+ ✓ Compiled /accounts in 4.8s (1201 modules)
+ GET /accounts 200 in 7365ms
+ ○ Compiling /administration ...
+ ✓ Compiled /administration in 748ms (1208 modules)
+ GET /administration 200 in 951ms
+ GET /announcements 200 in 173ms
+ GET /apps 200 in 210ms
+ ○ Compiling /ask-ai ...
+ ✓ Compiled /ask-ai in 774ms (1223 modules)
+ GET /ask-ai 200 in 1036ms
+ ○ Compiling /attendance ...
+ ✓ Compiled /attendance in 1757ms (1231 modules)
+ GET /attendance 200 in 1955ms
+ ○ Compiling /audit-logs ...
+ ✓ Compiled /audit-logs in 558ms (1240 modules)
+ GET /audit-logs 200 in 840ms
+ ○ Compiling /automations ...
+ ✓ Compiled /automations in 1099ms (1270 modules)
+ GET /automations 200 in 1362ms
+ ○ Compiling /beat-plans ...
+ ✓ Compiled /beat-plans in 923ms (1325 modules)
+ GET /beat-plans 200 in 1119ms
+ ○ Compiling /bugs ...
+ ✓ Compiled /bugs in 550ms (736 modules)
+ GET /bugs 200 in 872ms
+ ○ Compiling /claims ...
+ ✓ Compiled /claims in 836ms (1343 modules)
+ GET /claims 200 in 2809ms
+ ○ Compiling /client-setup ...
+ ✓ Compiled /client-setup in 725ms (1356 modules)
+ GET /client-setup 200 in 968ms
+ ○ Compiling /clients ...
+ ✓ Compiled /clients in 2.7s (2067 modules)
+ GET /clients 200 in 3275ms
+ ○ Compiling /collaboration ...
+ ✓ Compiled /collaboration in 7.5s (2233 modules)
+ GET /collaboration 200 in 8069ms
+ ○ Compiling /custom-fields ...
+ ✓ Compiled /custom-fields in 1628ms (2240 modules)
+ GET /custom-fields 200 in 1862ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 2.4s (3275 modules)
+ GET /dashboard 200 in 3280ms
+ ○ Compiling /goals ...
+ ✓ Compiled /goals in 3.7s (3282 modules)
+ GET /goals 200 in 5488ms
+ ○ Compiling /internal-organizations ...
+ ✓ Compiled /internal-organizations in 1278ms (3392 modules)
+ GET /internal-organizations 200 in 1824ms
+ ○ Compiling /leads ...
+ ✓ Compiled /leads in 6.5s (3404 modules)
+ GET /leads 200 in 6698ms
+ ○ Compiling /leaves ...
+ ✓ Compiled /leaves in 4s (3411 modules)
+ GET /leaves 200 in 4217ms
+ ○ Compiling /modules ...
+ ✓ Compiled /modules in 3.4s (3418 modules)
+ GET /modules 200 in 3593ms
+ ○ Compiling /notifications ...
+ ✓ Compiled /notifications in 1938ms (3425 modules)
+ GET /notifications 200 in 2163ms
+ ○ Compiling /onboarding ...
+ ✓ Compiled /onboarding in 928ms (2156 modules)
+ GET /onboarding 200 in 1197ms
+ ○ Compiling /opportunities ...
+ ✓ Compiled /opportunities in 1382ms (3447 modules)
+ GET /opportunities 200 in 1681ms
+ GET /orders 200 in 180ms
+ ○ Compiling /organizations ...
+ ✓ Compiled /organizations in 1331ms (3464 modules)
+ GET /organizations 200 in 1576ms
+ ○ Compiling /payroll ...
+ ✓ Compiled /payroll in 1311ms (3471 modules)
+ GET /payroll 200 in 1554ms
+ ○ Compiling /products ...
+ ✓ Compiled /products in 3.5s (3478 modules)
+ GET /products 200 in 3712ms
+ ○ Compiling /quotation-templates ...
+ ✓ Compiled /quotation-templates in 8.6s (3497 modules)
+ GET /quotation-templates 200 in 8956ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.3s (2197 modules)
+ GET /quote 404 in 2553ms
+ ○ Compiling /rates ...
+ ✓ Compiled /rates in 7.2s (3505 modules)
+ GET /rates 200 in 7354ms
+ ○ Compiling /referrals ...
+ ✓ Compiled /referrals in 1224ms (2207 modules)
+ GET /referrals 200 in 1538ms
+ ○ Compiling /reports ...
+ ✓ Compiled /reports in 1700ms (3517 modules)
+ GET /reports 200 in 1946ms
+ ○ Compiling /requests ...
+ ✓ Compiled /requests in 977ms (2034 modules)
+ GET /requests 200 in 1265ms
+ ○ Compiling /roles ...
+ ✓ Compiled /roles in 3.2s (3348 modules)
+ GET /roles 200 in 3431ms
+ ○ Compiling /sales-dashboard ...
+ ✓ Compiled /sales-dashboard in 2.1s (3373 modules)
+ GET /sales-dashboard 200 in 2525ms
+ ○ Compiling /sales-targets ...
+ ✓ Compiled /sales-targets in 1605ms (3382 modules)
+ GET /sales-targets 200 in 1879ms
+ ○ Compiling /security ...
+ ✓ Compiled /security in 1374ms (3396 modules)
+ GET /security 200 in 1702ms
+ GET /service-orders 200 in 197ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 3s (3438 modules)
+ GET /settings 200 in 3332ms
+ ○ Compiling /stages ...
+ ✓ Compiled /stages in 1653ms (3445 modules)
+ GET /stages 200 in 1952ms
+ ○ Compiling /timesheets ...
+ ✓ Compiled /timesheets in 1365ms (3459 modules)
+ GET /timesheets 200 in 1596ms
+ ○ Compiling /trips ...
+ ✓ Compiled /trips in 1447ms (3466 modules)
+ GET /trips 200 in 1657ms
+ ○ Compiling /users ...
+ ✓ Compiled /users in 1194ms (2117 modules)
+ GET /users 200 in 1535ms
+ ○ Compiling /visits ...
+ ✓ Compiled /visits in 1334ms (3480 modules)
+ GET /visits 200 in 1553ms
+ ○ Compiling /workflows ...
+ ✓ Compiled /workflows in 1796ms (3509 modules)
+ GET /workflows 200 in 2133ms
+ GET / 200 in 156ms
+ ○ Compiling /register ...
+ ✓ Compiled /register in 1188ms (2143 modules)
+ GET /register 200 in 1420ms
+ GET /apps 200 in 107ms
+ GET /login 404 in 34ms
+ ○ Compiling /quote/[id] ...
+ ✓ Compiled /quote/[id] in 1872ms (2780 modules)
+ GET /quote/d1000000-0000-4000-8000-000000008101 200 in 10129ms
+ ✓ Compiled in 3.3s (2017 modules)
+ ✓ Compiled in 464ms (1373 modules)
+ ✓ Compiled in 489ms (1373 modules)
+ ✓ Compiled in 426ms (1373 modules)
+ ✓ Compiled in 1475ms (1373 modules)
+ ✓ Compiled in 466ms (1373 modules)
+ ✓ Compiled in 393ms (1373 modules)
+ ✓ Compiled in 375ms (1373 modules)
+ ✓ Compiled in 410ms (1373 modules)
+ ✓ Compiled in 882ms (2017 modules)
+ ✓ Compiled in 1396ms (2017 modules)
+ ✓ Compiled in 675ms (2017 modules)
+ ✓ Compiled in 624ms (2017 modules)
+ ✓ Compiled in 767ms (2017 modules)
+ GET /announcements 200 in 1803ms
+ ○ Compiling /administration ...
+ ✓ Compiled /administration in 3.9s (649 modules)
+ GET /administration 200 in 4168ms
+ ○ Compiling /notifications ...
+ ✓ Compiled /notifications in 1215ms (654 modules)
+ GET /notifications 200 in 1445ms
+ ○ Compiling /requests ...
+ ✓ Compiled /requests in 1592ms (658 modules)
+ GET /requests 200 in 1824ms
+ ○ Compiling /onboarding ...
+ ✓ Compiled /onboarding in 1934ms (653 modules)
+ GET /onboarding 200 in 2462ms
+ ○ Compiling /accounts ...
+ ✓ Compiled /accounts in 3.9s (661 modules)
+ GET /accounts 200 in 5313ms
+ ○ Compiling /administration ...
+ ✓ Compiled /administration in 711ms (666 modules)
+ GET /administration 200 in 1320ms
+ ○ Compiling /announcements ...
+ ✓ Compiled /announcements in 718ms (671 modules)
+ GET /announcements 200 in 1211ms
+ ○ Compiling /apps ...
+ ✓ Compiled /apps in 1134ms (676 modules)
+ GET /apps 200 in 1693ms
+ ○ Compiling /ask-ai ...
+ ✓ Compiled /ask-ai in 1184ms (685 modules)
+ GET /ask-ai 200 in 1909ms
+ ○ Compiling /attendance ...
+ ✓ Compiled /attendance in 1299ms (691 modules)
+ GET /attendance 200 in 1984ms
+ ○ Compiling /audit-logs ...
+ ✓ Compiled /audit-logs in 955ms (697 modules)
+ GET /audit-logs 200 in 1605ms
+ ○ Compiling /automations ...
+ ✓ Compiled /automations in 2.2s (712 modules)
+ GET /automations 200 in 2995ms
+ ○ Compiling /beat-plans ...
+ ✓ Compiled /beat-plans in 7.6s (741 modules)
+ GET /beat-plans 200 in 8345ms
+ ○ Compiling /bugs ...
+ ✓ Compiled /bugs in 1354ms (746 modules)
+ GET /bugs 200 in 1985ms
+ ○ Compiling /claims ...
+ ✓ Compiled /claims in 1289ms (754 modules)
+ GET /claims 200 in 2000ms
+ ○ Compiling /client-setup ...
+ ✓ Compiled /client-setup in 1597ms (762 modules)
+ GET /client-setup 200 in 2178ms
+ ○ Compiling /clients ...
+ ✓ Compiled /clients in 3.9s (1471 modules)
+ GET /clients 200 in 5574ms
+ ○ Compiling /collaboration ...
+ ✓ Compiled /collaboration in 13.7s (1555 modules)
+ GET /collaboration 200 in 15645ms
+ ○ Compiling /custom-fields ...
+ ✓ Compiled /custom-fields in 8s (1560 modules)
+ GET /custom-fields 200 in 8611ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 3.5s (2079 modules)
+ GET /dashboard 200 in 4513ms
+ ○ Compiling /goals ...
+ ✓ Compiled /goals in 8.6s (2084 modules)
+ GET /goals 200 in 9298ms
+ ○ Compiling /internal-organizations ...
+ ✓ Compiled /internal-organizations in 1935ms (2139 modules)
+ GET /internal-organizations 200 in 3411ms
+ ○ Compiling /leads ...
+ ✓ Compiled /leads in 6.2s (2146 modules)
+ GET /leads 200 in 8741ms
+ ○ Compiling /leaves ...
+ ✓ Compiled /leaves in 1574ms (2055 modules)
+ GET /leaves 200 in 2276ms
+ ○ Compiling /modules ...
+ ✓ Compiled /modules in 1338ms (2060 modules)
+ GET /modules 200 in 1968ms
+ GET /notifications 200 in 163ms
+ GET /onboarding 200 in 153ms
+ ○ Compiling /opportunities ...
+ ✓ Compiled /opportunities in 1353ms (2070 modules)
+ GET /opportunities 200 in 1922ms
+ GET /orders 200 in 212ms
+ ○ Compiling /organizations ...
+ ✓ Compiled /organizations in 1521ms (2080 modules)
+ GET /organizations 200 in 2146ms
+ ○ Compiling /payroll ...
+ ✓ Compiled /payroll in 1388ms (2085 modules)
+ GET /payroll 200 in 1935ms
+ ○ Compiling /products ...
+ ✓ Compiled /products in 1487ms (2077 modules)
+ GET /products 200 in 2185ms
+ ○ Compiling /quotation-templates ...
+ ✓ Compiled /quotation-templates in 1696ms (2091 modules)
+ GET /quotation-templates 200 in 2193ms
+ ○ Compiling /rates ...
+ ✓ Compiled /rates in 1860ms (2096 modules)
+ GET /rates 200 in 2396ms
+ ○ Compiling /referrals ...
+ ✓ Compiled /referrals in 2s (2101 modules)
+ GET /referrals 200 in 2645ms
+ ○ Compiling /reports ...
+ ✓ Compiled /reports in 1638ms (2106 modules)
+ GET /reports 200 in 2170ms
+ GET /requests 200 in 162ms
+ ○ Compiling /roles ...
+ ✓ Compiled /roles in 1672ms (2029 modules)
+ GET /roles 200 in 2254ms
+ ○ Compiling /sales-dashboard ...
+ ✓ Compiled /sales-dashboard in 6.5s (2043 modules)
+ GET /sales-dashboard 200 in 7285ms
+ ○ Compiling /sales-targets ...
+ ✓ Compiled /sales-targets in 1671ms (2049 modules)
+ GET /sales-targets 200 in 2229ms
+ ○ Compiling /security ...
+ ✓ Compiled /security in 1751ms (2058 modules)
+ GET /security 200 in 2230ms
+ GET /service-orders 200 in 140ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 1851ms (2080 modules)
+ GET /settings 200 in 2441ms
+ ○ Compiling /stages ...
+ ✓ Compiled /stages in 1720ms (2085 modules)
+ GET /stages 200 in 2244ms
+ ○ Compiling /timesheets ...
+ ✓ Compiled /timesheets in 1698ms (2077 modules)
+ GET /timesheets 200 in 2251ms
+ ○ Compiling /trips ...
+ ✓ Compiled /trips in 1596ms (2082 modules)
+ GET /trips 200 in 2105ms
+ ○ Compiling /users ...
+ ✓ Compiled /users in 2.1s (2089 modules)
+ GET /users 200 in 2783ms
+ ○ Compiling /visits ...
+ ✓ Compiled /visits in 1840ms (2094 modules)
+ GET /visits 200 in 2325ms
+ ○ Compiling /workflows ...
+ ✓ Compiled /workflows in 1842ms (2112 modules)
+ GET /workflows 200 in 2393ms
+ ○ Compiling /accounts ...
+ ✓ Compiled /accounts in 2.3s (2113 modules)
+ GET /accounts 200 in 3070ms
+ ○ Compiling /administration ...
+ ✓ Compiled /administration in 1776ms (2118 modules)
+ GET /administration 200 in 2293ms
+ ○ Compiling /announcements ...
+ ✓ Compiled /announcements in 2.1s (2123 modules)
+ GET /announcements 200 in 2608ms
+ ○ Compiling /apps ...
+ ✓ Compiled /apps in 2.2s (2128 modules)
+ GET /apps 200 in 2695ms
+ ○ Compiling /ask-ai ...
+ ✓ Compiled /ask-ai in 1984ms (2134 modules)
+ GET /ask-ai 200 in 2518ms
+ ○ Compiling /attendance ...
+ ✓ Compiled /attendance in 5.8s (2139 modules)
+ GET /attendance 200 in 6329ms
+ ○ Compiling /audit-logs ...
+ ✓ Compiled /audit-logs in 2.4s (2144 modules)
+ GET /audit-logs 200 in 2941ms
+ ○ Compiling /automations ...
+ ✓ Compiled /automations in 2.1s (2157 modules)
+ GET /automations 200 in 2706ms
+ ○ Compiling /beat-plans ...
+ ✓ Compiled /beat-plans in 2.4s (2182 modules)
+ GET /beat-plans 200 in 2899ms
+ ○ Compiling /bugs ...
+ ✓ Compiled /bugs in 2.3s (2187 modules)
+ GET /bugs 200 in 2921ms
+ ○ Compiling /claims ...
+ ✓ Compiled /claims in 3s (2195 modules)
+ GET /claims 200 in 3626ms
+ ○ Compiling /client-setup ...
+ ✓ Compiled /client-setup in 2.6s (2203 modules)
+ GET /client-setup 200 in 3219ms
+ ○ Compiling /clients ...
+ ✓ Compiled /clients in 2.6s (2208 modules)
+ GET /clients 200 in 3191ms
+ ○ Compiling /collaboration ...
+ ✓ Compiled /collaboration in 3s (2287 modules)
+ GET /collaboration 200 in 3648ms
+ ○ Compiling /custom-fields ...
+ ✓ Compiled /custom-fields in 2.5s (2292 modules)
+ GET /custom-fields 200 in 2940ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 2.7s (2302 modules)
+ GET /dashboard 200 in 3294ms
+ ○ Compiling /goals ...
+ ✓ Compiled /goals in 2.5s (2307 modules)
+ GET /goals 200 in 3123ms
+ ○ Compiling /internal-organizations ...
+ ✓ Compiled /internal-organizations in 1957ms (2160 modules)
+ GET /internal-organizations 200 in 2437ms
+ ○ Compiling /leads ...
+ ✓ Compiled /leads in 1509ms (2167 modules)
+ GET /leads 200 in 1920ms
+ ○ Compiling /leaves ...
+ ✓ Compiled /leaves in 1805ms (2172 modules)
+ GET /leaves 200 in 2335ms
+ ○ Compiling /modules ...
+ ✓ Compiled /modules in 1985ms (2177 modules)
+ GET /modules 200 in 2468ms
+ GET /notifications 200 in 114ms
+ GET /onboarding 200 in 126ms
+ ○ Compiling /opportunities ...
+ ✓ Compiled /opportunities in 2.3s (2187 modules)
+ GET /opportunities 200 in 2887ms
+ GET /orders 200 in 139ms
+ ○ Compiling /organizations ...
+ ✓ Compiled /organizations in 2.1s (2196 modules)
+ GET /organizations 200 in 2630ms
+ ○ Compiling /payroll ...
+ ✓ Compiled /payroll in 2.3s (2201 modules)
+ GET /payroll 200 in 2914ms
+ ○ Compiling /products ...
+ ✓ Compiled /products in 5.6s (2206 modules)
+ GET /products 200 in 6236ms
+ ○ Compiling /quotation-templates ...
+ ✓ Compiled /quotation-templates in 2s (2216 modules)
+ GET /quotation-templates 200 in 2554ms
+ ○ Compiling /rates ...
+ ✓ Compiled /rates in 2s (2221 modules)
+ GET /rates 200 in 2463ms
+ ○ Compiling /referrals ...
+ ✓ Compiled /referrals in 1638ms (2152 modules)
+ GET /referrals 200 in 2126ms
+ ○ Compiling /reports ...
+ ✓ Compiled /reports in 1623ms (2157 modules)
+ GET /reports 200 in 2046ms
+ GET /requests 200 in 121ms
+ ○ Compiling /roles ...
+ ✓ Compiled /roles in 1752ms (2163 modules)
+ GET /roles 200 in 2223ms
+ ○ Compiling /sales-dashboard ...
+ ✓ Compiled /sales-dashboard in 2s (2177 modules)
+ GET /sales-dashboard 200 in 2697ms
+ ○ Compiling /sales-targets ...
+ ✓ Compiled /sales-targets in 1765ms (2183 modules)
+ GET /sales-targets 200 in 2261ms
+ ○ Compiling /security ...
+ ✓ Compiled /security in 1525ms (2154 modules)
+ GET /security 200 in 1946ms
+ GET /service-orders 200 in 113ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 1683ms (2176 modules)
+ GET /settings 200 in 2144ms
+ ○ Compiling /stages ...
+ ✓ Compiled /stages in 1621ms (2181 modules)
+ GET /stages 200 in 2027ms
+ ○ Compiling /timesheets ...
+ ✓ Compiled /timesheets in 1653ms (2189 modules)
+ GET /timesheets 200 in 2105ms
+ ○ Compiling /trips ...
+ ✓ Compiled /trips in 2.9s (2194 modules)
+ GET /trips 200 in 3601ms
+ ○ Compiling /users ...
+ ✓ Compiled /users in 2.3s (2101 modules)
+ GET /users 200 in 3252ms
+ ○ Compiling /visits ...
+ ✓ Compiled /visits in 19.1s (2106 modules)
+ GET /visits 200 in 19677ms
+ ○ Compiling /workflows ...
+ ✓ Compiled /workflows in 3s (2122 modules)
+ GET /workflows 200 in 3587ms
+ ○ Compiling /quote/[id] ...
+ ✓ Compiled /quote/[id] in 1459ms (654 modules)
+ GET /quote/d1000000-0000-4000-8000-000000008101 200 in 2975ms
+ GET /onboarding 200 in 198ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1091ms (1172 modules)
+ GET /dashboard 200 in 1489ms
+ ○ Compiling /attendance ...
+ ✓ Compiled /attendance in 2.7s (1172 modules)
+ GET /attendance 200 in 2982ms
+ ○ Compiling /announcements ...
+ ✓ Compiled /announcements in 2.6s (1171 modules)
+ GET /announcements 200 in 2882ms
+ GET /requests 200 in 176ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.3s (1171 modules)
+ GET / 200 in 3343ms

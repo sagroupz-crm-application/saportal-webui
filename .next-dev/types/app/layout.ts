@@ -1,4 +1,4 @@
-// File: D:\sa\SA PORTAL\frontend-service\app\layout.tsx
+// File: D:\sa\SA PORTAL\saportal-webui\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

@@ -12,6 +12,7 @@ export type MenuItem = {
 
 export const MENU_REGISTRY: MenuItem[] = [
   { key: "dashboard", href: "/dashboard", label: "Overview", icon: "dashboard", group: "Workspace", description: "Your daily landing view — AI brief, goals, approvals and personalized dashboards." },
+  { key: "announcements", href: "/announcements", label: "Announcements", icon: "megaphone", group: "Workspace", description: "Birthdays, anniversaries, appreciations and achievements shared with the whole company." },
   { key: "collaboration", href: "/collaboration", label: "Collaboration", icon: "collaboration", group: "Workspace", description: "Shared team spaces for existing tasks, schedules, checklists, conversations, files and activity." },
   { key: "leads", href: "/leads", label: "Leads", icon: "users", group: "Sales", description: "Capture, assign, qualify and convert prospects into customers and opportunities." },
   { key: "opportunities", href: "/opportunities", label: "Opportunities", icon: "layers", group: "Sales", description: "Manage deals, contacts, products, quotations and stage history." },
@@ -25,6 +26,8 @@ export const MENU_REGISTRY: MenuItem[] = [
   { key: "service-orders", href: "/service-orders", label: "Service Dispatch", icon: "route", group: "Operations", description: "Plan service work and assign skilled technicians." },
 
   { key: "attendance", href: "/attendance", label: "Attendance", icon: "clock", group: "People", description: "Check-in, shifts, regularization and attendance approvals." },
+  { key: "onboarding", href: "/onboarding", label: "Onboarding", icon: "usercheck", group: "People", description: "New-joiner registration — personal, education, experience, family and nominee details plus documents. HR validates and the real role activates." },
+  { key: "referrals", href: "/referrals", label: "Referrals", icon: "users", group: "People", description: "Open positions, employee referrals and the requirement-to-hire pipeline with referral bonuses." },
   { key: "beat-plans", href: "/beat-plans", label: "Beat & Tasks", icon: "map", group: "People", description: "Schedule customer visits, assign collaborative work, and track task time." },
   { key: "visits", href: "/visits", label: "Field Visits", icon: "pin", group: "People", description: "Track visits, location, distance and visit approvals." },
   { key: "timesheets", href: "/timesheets", label: "Timesheets", icon: "calendar", group: "People", description: "Record project hours and submit weekly timesheets." },
@@ -40,6 +43,7 @@ export const MENU_REGISTRY: MenuItem[] = [
   { key: "ask-ai", href: "/ask-ai", label: "AI Assistant", icon: "sparkles", group: "Insights", description: "Ask questions and review contextual business insights." },
   { key: "notifications", href: "/notifications", label: "Notifications", icon: "bell", group: "Workspace", description: "Read notifications, mentions and approval updates." },
   { key: "bugs", href: "/bugs", label: "Report & Bug", icon: "bug", group: "Support", description: "Report application issues and track them through triage to closure." },
+  { key: "requests", href: "/requests", label: "Requests", icon: "ticket", group: "Support", description: "Raise internal requests — travel tickets, advances, IT support, visiting cards — with multi-level approvals and automatic SLA escalation." },
 
   { key: "users", href: "/users", label: "Users", icon: "users", group: "Administration", description: "Create users, assign roles, managers, shifts and internal divisions." },
   { key: "clients", href: "/clients", label: "Client Master", icon: "org", group: "Administration", description: "Maintain client contacts used by visits, schedules and field work." },
@@ -61,9 +65,9 @@ export const MENU_GROUPS = ["Workspace", "Sales", "People", "Finance", "Operatio
 // Only task screens appear in the primary navigation. Configuration lives in
 // the Administration app; notifications are available from the top bar.
 export const APP_MENU_KEYS = [
-  "dashboard", "collaboration", "leads", "opportunities", "products", "sales-targets", "organizations", "accounts", "sales-dashboard",
-  "attendance", "beat-plans", "visits", "timesheets", "leaves", "payroll", "goals",
-  "trips", "claims", "orders", "service-orders", "reports", "ask-ai", "bugs",
+  "dashboard", "announcements", "collaboration", "leads", "opportunities", "products", "sales-targets", "organizations", "accounts", "sales-dashboard",
+  "attendance", "beat-plans", "visits", "timesheets", "leaves", "payroll", "goals", "onboarding", "referrals",
+  "trips", "claims", "orders", "service-orders", "reports", "ask-ai", "bugs", "requests",
 ];
 
 export const ADMIN_MENU_KEYS = [

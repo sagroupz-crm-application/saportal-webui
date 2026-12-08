@@ -8,6 +8,12 @@ type ProductOption = Named & { level: number; parent_id?: string | null };
 type SettingOption = { key: string; label?: string };
 
 const optional = (value: string) => value.trim() || undefined;
+const validDateOpt = (value: string | undefined, label: string) => {
+  const v = (value ?? "").trim();
+  if (!v) return undefined;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(v) || Number.isNaN(Date.parse(v))) throw new Error(`${label} must be YYYY-MM-DD.`);
+  return v;
+};
 const keyOf = (values: ImportValues, fields: string[]) => fields.map((field) => normalizeImportLabel(values[field])).join("");
 const choices = <T extends Named>(items: T[]) => items.map((item) => ({ value: item.id, label: item.name }));
 const userName = (user: UserOption) => user.name ?? `${user.first_name ?? ""} ${user.last_name ?? ""}`.trim();
@@ -33,6 +39,8 @@ export function usersImport({ roles, orgs, users, vehicles }: { roles: RoleOptio
       { key: "manager", label: "Manager", example: users[0]?.email ?? "", description: "Optional existing manager name, email, username or employee code." },
       { key: "vehicle", label: "Vehicle", example: vehicles[0]?.key ?? "two_wheeler", description: "Existing vehicle key or label; used for field reimbursement." },
       { key: "shift", label: "Shift", example: "", description: "Optional configured shift key." },
+      { key: "date_of_birth", label: "Date of birth", example: "1990-04-17", aliases: ["dob", "birthday"], description: "YYYY-MM-DD; drives birthday announcements." },
+      { key: "date_of_joining", label: "Date of joining", example: "2022-07-04", aliases: ["joining date", "doj"], description: "YYYY-MM-DD; drives work-anniversary announcements." },
     ],
     uniqueGroups: [["email"], ["username"], ["employee_code"]],
     existingKeys: uniqueExisting(users, [["email"], ["username"], ["employee_code"]], (user, field) => user[field as keyof UserOption]),
@@ -48,6 +56,7 @@ export function usersImport({ roles, orgs, users, vehicles }: { roles: RoleOptio
         manager_id: v.manager ? importChoice(v.manager, "Manager", managerChoices) : undefined,
         vehicle_type: ["employee", "marketing_user"].includes(baseRole ?? "") && v.vehicle ? importChoice(v.vehicle, "Vehicle", vehicles.map((item) => ({ value: item.key, label: item.label ?? item.key }))) : undefined,
         shift_key: optional(v.shift), must_change_password: true,
+        date_of_birth: validDateOpt(v.date_of_birth, "Date of birth"), date_of_joining: validDateOpt(v.date_of_joining, "Date of joining"),
       };
     },
     resultText: (response) => typeof response.temporary_password === "string" ? `One-time password: ${response.temporary_password}` : "Created",
